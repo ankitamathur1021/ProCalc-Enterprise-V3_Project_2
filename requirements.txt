@@ -1,0 +1,5 @@
+# Python 3.9+; online lookups use standard-library urllib.
+numpy>=1.24
+matplotlib>=3.7
+openpyxl>=3.1
+reportlab>=4.0,<5.0
